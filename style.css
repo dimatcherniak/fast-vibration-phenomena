@@ -1,0 +1,251 @@
+/* =============================================
+   Fast Vibration Phenomena — Modern CSS
+   ============================================= */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #fdf9f3;
+  --bg2:       #f4ede0;
+  --text:      #1a1208;
+  --muted:     #6b5a3e;
+  --accent:    #8b1a1a;
+  --accent2:   #1a5c8b;
+  --border:    #d4c4a8;
+  --sim-bg:    #050810;
+  --font-body: 'Crimson Pro', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-head: 'Libre Baskerville', Georgia, serif;
+}
+
+html { font-size: 18px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.75;
+  min-height: 100vh;
+}
+
+/* ---- Layout ---- */
+.page-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 2rem 4rem;
+}
+
+/* ---- Nav bar ---- */
+.site-nav {
+  background: var(--accent);
+  padding: 0.5rem 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.site-nav a {
+  color: #f5e6d0;
+  text-decoration: none;
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+.site-nav a:hover { color: #fff; text-decoration: underline; }
+.site-nav .brand {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-right: auto;
+  color: #fff;
+}
+
+/* ---- Section nav (prev/next/toc) ---- */
+.sec-nav {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+.sec-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px; height: 28px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.sec-nav a:hover { background: #6a1010; }
+.sec-nav a.toc::after  { content: '≡'; font-size: 1rem; }
+.sec-nav a.prev::after { content: '◀'; font-size: 0.7rem; }
+.sec-nav a.next::after { content: '▶'; font-size: 0.7rem; }
+
+/* ---- Typography ---- */
+h1 { font-family: var(--font-head); font-size: 1.9rem; margin-bottom: 0.25rem; color: var(--accent); line-height: 1.2; }
+h2 { font-family: var(--font-head); font-size: 1.5rem; margin: 1.5rem 0 0.5rem; color: var(--accent); }
+h3 { font-family: var(--font-head); font-size: 1.15rem; margin: 1.2rem 0 0.3rem; }
+h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 400; font-style: italic; color: var(--muted); margin-bottom: 0.75rem; }
+
+p { margin-bottom: 1rem; }
+hr { border: none; border-top: 1px solid var(--border); margin: 1.25rem 0; }
+
+a { color: var(--accent2); }
+a:hover { color: var(--accent); }
+
+ol, ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+li { margin-bottom: 0.3rem; }
+ol ol { list-style: lower-alpha; }
+
+/* ---- Images (equation GIFs etc) ---- */
+img.eq { vertical-align: middle; }
+img.inline { vertical-align: middle; }
+.eq-center { text-align: center; margin: 0.75rem 0; }
+img.fig { max-width: 100%; height: auto; }
+
+/* ---- Simulation canvas wrapper ---- */
+.sim-box {
+  background: var(--sim-bg);
+  border: 2px solid #2a3a5a;
+  display: inline-block;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.sim-box canvas { display: block; }
+
+/* ---- Full Pendulum applet layout ---- */
+.applet-wrap {
+  float: right;
+  margin: 0 0 1rem 1.5rem;
+  clear: right;
+}
+.applet-wrap.left-float {
+  float: left;
+  margin: 0 1.5rem 1rem 0;
+}
+.applet-clear { clear: both; }
+
+/* ---- Control panel (for full Pendulum applet) ---- */
+.ctrl-panel {
+  background: #0f1a2e;
+  color: #a0c4e8;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 8px;
+  border: 1px solid #1e3050;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ctrl-panel .ctrl-title {
+  color: #4af0a0;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid #1e3050;
+  padding-bottom: 3px;
+  margin-bottom: 2px;
+}
+.ctrl-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.ctrl-row label { flex: 1; color: #6888a8; }
+.ctrl-row .val { color: #cce; width: 46px; text-align: right; }
+.ctrl-btn {
+  background: #1a2a40;
+  border: 1px solid #2a4060;
+  color: #80b0d0;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  padding: 1px 4px;
+  line-height: 1.4;
+}
+.ctrl-btn:hover { background: #243550; }
+.ctrl-btn.stop { border-color: #a04020; color: #e08060; }
+.ctrl-btn.stop:hover { background: #2a1a10; }
+
+/* ---- Inline pendulum row (for Fast.html multiple pendulums) ---- */
+.pend-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: #f9f3ea;
+  border-left: 3px solid var(--border);
+}
+.pend-row .sim-box { flex-shrink: 0; }
+.pend-row .pend-text { flex: 1; font-size: 0.95rem; }
+
+/* ---- Table of contents ---- */
+.toc-box {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 1.25rem 1.5rem;
+  margin: 1.25rem 0;
+  border-radius: 3px;
+}
+.toc-box h3 { margin-top: 0; color: var(--accent); font-size: 1rem; letter-spacing: 0.04em; }
+
+/* ---- Reference list ---- */
+.ref-list { list-style: none; padding: 0; }
+.ref-list li { padding: 0.4rem 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+.ref-list li:last-child { border-bottom: none; }
+
+/* ---- Author photos sidebar ---- */
+.photo-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+.photo-sidebar a { display: block; }
+.photo-sidebar img { border: 2px solid var(--border); border-radius: 2px; }
+
+/* ---- Home page cards ---- */
+.card-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.card {
+  display: block;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background 0.2s, border-color 0.2s;
+  border-radius: 3px;
+}
+.card:hover { background: #e8dcc8; border-color: var(--accent); color: var(--accent); }
+
+/* ---- Intro pendulum row (home page decorative) ---- */
+.intro-pends {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 650px) {
+  .applet-wrap { float: none; margin: 1rem 0; }
+  .pend-row { flex-direction: column; }
+}

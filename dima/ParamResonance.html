@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum: Primary Parametric Resonance</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>Pendulum: Primary Parametric Resonance</h2>
+  <div class="sec-nav">
+    <a class="prev" href="Resonance.html" title="External Resonance"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Fast.html" title="Next Section"></a>
+  </div>
+  <hr>
+
+  <div class="applet-wrap" id="pend-param"></div>
+
+  <p>
+    The resonance we are dealing with now differs from external resonance. It appears when the pendulum
+    axis is shaken <em>vertically</em>. This looks a little strange: it seems there are no forces that
+    might swing the pendulum. So let us first make the experiment and then discuss the solution.
+  </p>
+  <p>
+    Choose <strong>&lsquo;Parametric Resonance&rsquo;</strong> in the selection box. Again the frequency
+    response will be plotted. Again it consists of two branches but both of them set against the zero
+    axis. The <em>zero-solution</em> (pendulum at rest downward) can be stable. But the zero solution
+    becomes unstable between branches: if you set the frequency
+    <img class="eq" src="NJU.GIF" height="13" width="10" alt="nu"> so as to put the red point in between
+    branches and then push the pendulum a little, you will see the oscillations increase very fast.
+  </p>
+  <p>
+    As soon as you increase frequency to take the red point out of the &ldquo;dangerous&rdquo; zone between
+    branches, the zero solution again gains stability and the pendulum stops swinging.
+  </p>
+  <p>Some more phenomena to note:</p>
+  <p>
+    <strong>1)</strong> The resonant peak is inclined toward the left. This corresponds to a
+    <em>softening</em> type of nonlinearity. The point where the left peak branch touches the zero axis
+    is important: the zero solution is stable to the left and unstable to the right. As the excitation
+    frequency crosses this point from left to right, the oscillations suddenly increase wildly &mdash;
+    a <em>subcritical Hopf bifurcation</em>. The same point for the right peak branch is a
+    <em>supercritical (soft) Hopf bifurcation</em>: oscillations arise gradually, not by a wild jump.
+    <strong>Try to make your own experiments to see this.</strong>
+  </p>
+  <p>
+    <strong>2)</strong> Under the left unstable branch the zero-solution is stable. But the top branch
+    solution is also stable! So both the zero and the non-zero solutions are stable for excitation
+    frequencies left of the subcritical Hopf bifurcation. Which solution will be chosen depends on the
+    initial conditions &mdash; the solution is attracted to one or the other <em>attractor</em> and
+    repelled from the <em>repeller</em> (unstable branch).
+    <strong>Try to make your own experiments to see this.</strong>
+    Set the excitation frequency a little to the left of the subcritical Hopf bifurcation; the solution
+    will depend on the initial inclination of the pendulum.
+  </p>
+  <p>In the <a href="Fast.html">next page</a> we&rsquo;ll consider the effects of very fast excitation.</p>
+
+  <div class="applet-clear"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="Resonance.html" title="External Resonance"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Fast.html" title="Next Section"></a>
+  </div>
+</div>
+<script src="../pendulum-applet.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFullPendulum('pend-param', 'Slow');
+  });
+</script>
+</body>
+</html>

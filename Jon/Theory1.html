@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effects of Fast Excitation: Theory Part 1 — Fast Vibration Phenomena</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="../dima/Index.html">Simulations</a>
+  <a href="Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <div class="sec-nav">
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Theory2.html" title="Part 2: Mass on Vibrating Plane"></a>
+  </div>
+  <hr>
+
+
+
+
+<h1>Nontrivial effects of Fast Excitation: Some Simple Examples and Theory</h1>
+
+<table border="0" width="100%">
+    <tr>
+        <td>&nbsp;</td>
+        <td><a href="http://www.staff.dtu.dk/jjth">Jon Juel Thomsen</a> 
+		(<a href="mailto:jjt@mek.dtu.dk">jjt@mek.dtu.dk</a>),<br>
+			Dept. of Solid Mechanics, Tech. Univ. of Denmark, <br>
+			Building 404, DK-2800 Lyngby, Denmark. </td>
+    </tr>
+</table>
+
+<hr>
+
+
+
+<p>Below you will find two examples on how to predict the effects
+of fast harmonic excitation. The first example shows stiffening
+effects and stabilization of the inverted position of a pendulum
+on a vibrating support. The other example shows effects of
+vibration-induced motion and smoothening of dry friction
+properties for <a href="Theory2.html">a mass on a vibrating plane</a>. The two systems and
+the effects are quite different, but we nevertheless end up with
+a <a href="Theory3.html">slight generalization</a> that encaptures both systems.</p>
+
+<h2><a name="Part_1">1. Pendulum on a Vibrating Support</a></h2>
+
+<p>Consider a pendulum with a vibrating support (Figure 1). The
+equation of motion is: </p>
+
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image173.gif" width="293" height="31"> </p>
+        </td>
+        <td><p align="right"><a name="Eq1">(1)</p>
+        </td>
+    </tr>
+</table>
+
+<p>where 
+<img src="Image67.gif" align="texttop" width="36" height="23">
+is the swing angle, 
+<img src="Image68.gif" align="texttop" width="61" height="25"> 
+is nondimensional time,
+<img src="Image70.gif" align="absbottom" width="86" height="28">
+is the linear natural frequency for small oscillations near 
+<img src="Image71.gif" align="texttop" width="45" height="20">, 
+<img src="Image69.gif" align="absbottom" width="85" height="26">, 
+<img src="Image72.gif" align="texttop" width="15" height="23"> 
+the damping ratio (actual to critical), <i>q</i> the
+relative amplitude of the vibrating support, and 
+<img src="Image73.gif" align="absmiddle" width="85" height="30">
+the nondimensional frequency of this excitation.</p>
+
+<div align="center"><center>
+<table border="0" cellpadding="9" cellspacing="0" width="339">
+    <tr>
+        <td valign="top" align="center">
+        <img src="Image74.gif"</td width="254" height="174">
+    </tr>
+    <tr>
+        <td valign="top" align="center"><b>Figure 1. Pendulum with an vibrating support </b> </td>
+    </tr>
+</table>
+</center></div>
+
+
+<p><b>Splitting Motions into Slow and Fast Components</b></p>
+
+<p>We consider the case where the support is vibrating rapidly at a small amplitude, i.e., 
+<img src="Image75.gif" align="texttop" width="56" height="18"> 
+and 
+<img src="Image76.gif" align="texttop" width="51" height="23">.
+Then one can split the total pendulum motion 
+<img src="Image77.gif" align="texttop" width="33" height="23"> 
+into slow and fast components as follows:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image78.gif" width="206" height="26"></p>
+        </td>
+        <td><p align="right"><a name="Eq2">(2)</p>
+        </td>
+    </tr>
+</table>
+
+<p>where <i>z</i> describes the <i>slow</i> <i>motions</i> at the
+time-scale of free pendulum oscillations, and 
+<img src="Image79.gif" align="absbottom" width="15" height="18"> 
+describes a small overlay of <i>fast</i> <i>motions</i> at the much faster rate of
+the support vibrations (for memorizing: <i>z</i>: <i>z</i>low; 
+<img src="Image84.gif" align="absbottom" width="15" height="18">:
+<i>ph</i>ast). We perceive 
+<img src="Image80.gif" align="absbottom" width="13" height="15"> 
+as the <i>slow</i> <i>time scale</i> and 
+<img src="Image81.gif" align="absbottom" width="30" height="20">
+as a <i>fast</i> <i>time scale</i>. We are mainly
+interested in the slow motions <i>z</i>, whereas the details of
+the fast overlay 
+<img src="Image79.gif" align="absbottom" width="15" height="18">
+interests us only by their effect on <i>z</i>. </p>
+
+<p>Considering (2) as a transform of variables from 
+<img src="Image82.gif" align="absbottom" width="13" height="20"> to 
+<i>z</i> and 
+<img src="Image84.gif" align="absbottom" width="15" height="18">, 
+we need to specify a
+constraint to make the transform unique. For this we require the
+fast-time average of the fast motions should be zero:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image90.gif" width="291" height="40"></p>
+        </td>
+        <td><p align="right"><a name="Eq3">(3)</p>
+        </td>
+    </tr>
+</table>
+
+<p>where 
+<img src="Image86.gif" align="absbottom" width="23" height="26"> 
+defines time averaging over one period of the fast excitation with the
+slow time 
+<img src="Image80.gif" align="absbottom" width="13" height="15">
+considered fixed. </p>
+
+<p>To determine the fast motions 
+<img src="Image84.gif" align="absbottom" width="15" height="18"> 
+we substitute (2) into (1), Taylor-expand
+<img src="Image91.gif" align="absbottom" width="108" height="26"> 
+for 
+<img src="Image92.gif" align="texttop" width="56" height="18">, 
+and obtain:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image93.gif" width="550" height="60"></p>
+        </td>
+        <td><p align="right"><a name="Eq4">(4)</p>
+        </td>
+    </tr>
+</table>
+
+<p>where 
+<img src="Image88.gif" align="texttop" width="90" height="23">, 
+<img src="Image89.gif" align="texttop" width="125" height="23">, and 
+<img src="Image94.gif" align="absbottom" width="60" height="26"> 
+denote small terms of the order 
+<img src="Image95.gif" width="31" height="21"> and less
+(note that 
+<img src="Image96.gif" align="texttop" width="56" height="18"> and 
+<i>q</i>&nbsp;<<&nbsp;1, 
+so we assume 
+<img src="Image98.gif" align="texttop" width="83" height="23">).
+To first order the solution of (4) is:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image99.gif" width="313" height="26"></p>
+        </td>
+        <td><p align="right"><a name="Eq5">(5)</p>
+        </td>
+    </tr>
+</table>
+
+<p>To determine the slow motions <i>z</i> we average (4) and
+obtain, using (3):</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image100.gif" width="378" height="28"></p>
+        </td>
+        <td><p align="right"><a name="Eq6">(6)</p>
+        </td>
+    </tr>
+</table>
+
+<p>or, substituting (5) for 
+<img src="Image84.gif" align="absbottom" width="15" height="18">, 
+noting that 
+<img src="Image101.gif" align="absmiddle" width="120" height="31">, 
+and dropping small terms of the order 
+<img src="Image102.gif" width="30" height="21">:
+</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image103.gif" width="291" height="31"></p>
+        </td>
+        <td><p align="right"><a name="Eq7">(7)</a></p>
+        </td>
+    </tr>
+</table>
+
+<p>Now, <i>z</i> denotes the slow component of the pendulum angle
+<img src="Image82.gif" align="absbottom" width="13" height="20">. 
+To obtain all the
+details of the pendulum motion we must add to <i>z</i> the small overlay of fast motions 
+<img src="Image105.gif" align="absmiddle" width="43" height="26"> 
+(<i>cf. </i><a href="#Eq2">(2)</a>), but for now we focus on the large, overall component <i>z</i>
+of the motion. As appears from (7) this <i>z</i>-component is
+governed by a differential equation similar to the original
+equation <a href="#Eq1">(1)</a>, though with the time-dependent forcing term 
+<img src="Image106.gif" align="absmiddle" width="86" height="26"> 
+being replaced by the term 
+<img src="Image107.gif" align="absmiddle" width="108" height="26">. 
+This term
+describes the average effect of the fast forcing. Note that (7)
+is autonomous, and thus considerably simpler to solve than is the
+original equation of motion <a href="#Eq1">(1)</a>.</p>
+
+<p><b>What happens to equilibriums when there is fast excitation?
+</b></p>
+
+<p>The static equilibriums for <i>z </i>is 
+<img src="Image108.gif" align="texttop" width="43" height="20"> and 
+<img src="Image109.gif" align="absbottom" width="45" height="15">, 
+as appears when letting 
+<img src="Image110.gif" align="absbottom" width="71" height="20"> 
+in (7) and solving for <i>z</i>. So the pendulum is in equilibrium when
+pointing straight up or down, just as when there is no support
+excitation. Though, when the excitation is sufficiently strong, 
+<img src="Image111.gif" align="absmiddle" width="83" height="26">, 
+there is an additional pair of equilibriums given by 
+<img src="Image112.gif" align="absmiddle" width="173" height="31">. 
+One can show that these are always unstable.</p>
+
+<p><b>How does the pendulum behave near the down-pointing
+equilibrium?</b></p>
+
+<p>We will find out by linearising (7) near 
+<img src="Image108.gif" align="texttop" width="43" height="20">:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image113.gif" width="240" height="25"></p>
+        </td>
+        <td><p align="right"><a name="Eq8">(8)</a></p>
+        </td>
+    </tr>
+</table>
+
+<p>where
+<img src="Image114.gif" align="texttop" width="21" height="23"> 
+is the effective natural frequency for free oscillations near 
+<img src="Image108.gif" align="texttop" width="43" height="20">:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image115.gif" width="128" height="26"></p>
+        </td>
+        <td><p align="right"><a name="Eq9">(9)</a></p>
+        </td>
+    </tr>
+</table>
+
+<p>Thus, free pendulum oscillations near the down-pointing
+equilibrium occur at a higher frequency when the support is
+vibrating up and down. For example, mounting a pendulum clock at
+a table that vibrates at intensity 
+<img src="Image116.gif" align="texttop" width="56" height="23">, 
+the clock will run 
+<img src="Image117.gif" align="absmiddle" width="110" height="30"> 
+faster than if 
+<img src="Image118.gif" align="texttop" width="60" height="23">. 
+Also, since the term 
+<img src="Image119.gif" align="absmiddle" width="38" height="25"> 
+in (8) is a linear stiffness term, one may talk about the <i>stiffening effect</i>
+of fast excitation. </p>
+
+<p><b>...and near the up-pointing equilibrium?</b></p>
+
+<p>Here we consider the linearisation of (7) about 
+<img src="Image120.gif" align="absbottom" width="45" height="15">:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image121.gif" width="290" height="25"></p>
+        </td>
+        <td><p align="right"><a name="Eq10">(10)</a></p>
+        </td>
+    </tr>
+</table>
+<p>where
+<img src="Image122.gif" align="texttop" width="23" height="23"> 
+is the effective natural frequency for free oscillations near 
+<img src="Image120.gif" align="absmiddle" width="45" height="15">:</p>
+<table border="0" width="100%">
+    <tr>
+        <td><p align="center"><img src="Image124.gif" width="131" height="26"></p>
+        </td>
+        <td><p align="right"><a name="Eq11">(11)</a></p>
+        </td>
+    </tr>
+</table>
+
+<p>Note here that the squared natural frequency changes sign when
+<img src="Image126.gif" align="absmiddle" width="83" height="26">. 
+When <img src="Image127.gif" align="absmiddle" width="83" height="26"> 
+the sign of 
+<img src="Image128.gif" align="absmiddle" width="23" height="23"> 
+is negative, which implies that the inverted pendulum position 
+<img src="Image123.gif" align="absmiddle" width="45" height="15"> 
+is unstable. However, when the vibrations of the support are sufficiently strong, 
+<img src="Image129.gif" align="absmiddle" width="83" height="26">, 
+then 
+<img src="Image128.gif" align="absmiddle" width="23" height="23"> 
+turns positive and the inverted pendulum position becomes stable (this result agrees
+with <a href="../references.html#kapitza_4">[4]</a>, using quite different methods). At such conditions of
+strong support vibrations, it appears from (10), any <i>slight</i>
+disturbance of the inverted pendulum will cause it to return to
+that position by performing damped oscillations at frequency 
+<img src="Image130.gif" align="texttop" width="23" height="23">. 
+But a <i>large</i>
+disturbance may cause the pendulum to cross the above-mentioned
+unstable equilibriums at 
+<img src="Image112.gif" align="absmiddle" width="173" height="31">, 
+and reach the lower stable equilibrium at 
+<img src="Image131.gif" align="absmiddle" width="43" height="20">.</p>
+
+<p>So, nontrivial effects may appear when subjecting a pendulum
+or any similar structure to fast vibrations. The effects
+mentioned above are not just mathematical artifacts; they can
+quite easily be demonstrated in the laboratory. Let's proceed
+with another example. </p>
+
+<hr>
+
+
+
+
+  <hr>
+  <div class="sec-nav">
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Theory2.html" title="Part 2: Mass on Vibrating Plane"></a>
+  </div>
+</div>
+</body>
+</html>

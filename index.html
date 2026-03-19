@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast Vibration Phenomena</title>
+<meta name="description" content="A short introduction to nonlinear dynamics. We consider a pendulum subjected to resonant and parametric resonant excitation. Also non-trivial effects of very fast excitation are examined.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="index.html">Home</a>
+  <a href="dima/Index.html">Simulations</a>
+  <a href="Jon/Index.html">Theory</a>
+  <a href="references.html">References</a>
+  <a href="Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h1>Fast Vibration Phenomena</h1>
+  <h4>Department of Mechanical Engineering &mdash; Solid Mechanics,<br>Technical University of Denmark</h4>
+  <hr>
+
+  <!-- Decorative inline pendulums -->
+  <div class="intro-pends">
+    <canvas data-pendulum='{"type":"Fast","Teta0":"1.74","Damp":"0","Omega":"30","ax":"0.07"}' width="60" height="60" class="sim-box"></canvas>
+    <canvas data-pendulum='{"type":"Fast","Teta0":"2.27","Damp":"0","Omega":"30","ax":"0.04","ay":"0.06"}' width="60" height="60" class="sim-box"></canvas>
+    <canvas data-pendulum='{"type":"Fast","Teta0":"1.74","Damp":"0.05","Omega":"30","ax":"0.062","qy":"0.39","Nju":"1.85"}' width="60" height="60" class="sim-box"></canvas>
+    <canvas data-pendulum='{"type":"Fast","Teta0":"1.05","Damp":"0","Omega":"30","ax":"0.04","ay":"0.06"}' width="60" height="60" class="sim-box"></canvas>
+    <canvas data-pendulum='{"type":"Only","VTeta0":"2","Damp":"0"}' width="60" height="60" class="sim-box"></canvas>
+    <canvas data-pendulum='{"type":"Fast","Teta0":"2.8","Damp":"0","Omega":"30","ay":"0.065"}' width="60" height="60" class="sim-box"></canvas>
+  </div>
+
+  <p>
+    Welcome to the world of fast vibrations. If you browse your way through our pages, we hope to make you
+    understand why fast vibrations have fascinated scientists for more than a century, and why we have chosen
+    to spend time studying what they are about.
+  </p>
+  <p>
+    Simply speaking, fast vibrations tend to align or move objects along their line of action. Already in the
+    beginning of this century, Kapitza <a href="references.html#kapitza_4">[4]</a> discovered this when he
+    decided to shake the support of a pendulum rapidly up and down. What he discovered was that the pendulum
+    could be stable upside-down as well as hang downwards as usual.
+    <a href="references.html#kapitza_4"><img src="clock.gif" align="right" height="70" width="50" alt="Clock"></a>
+  </p>
+  <p>
+    But is it possible to use fast vibrations for something else and perhaps a bit more useful than just
+    peculiar stabilizing tricks? We believe so, and would like to show you the results of the many hours we
+    have spent studying different ways that fast vibrations can be used to modify the behavior of engineering
+    systems, or even create new ones.
+  </p>
+  <p>
+    We will show you how it is possible to change a system&rsquo;s &lsquo;slow properties&rsquo; by adding
+    vibrations to it. The slow properties are, for example, the natural frequencies, the location and
+    stability of equilibrium positions, and the response to resonant excitation. But, vibrations can also
+    help in overcoming stability problems in mechanics, and they can be used to, almost magically, make
+    things slide smoothly on frictional surfaces.
+  </p>
+  <p>
+    However, these ideas did not just pop up in our heads &mdash; we were greatly inspired. It seems that
+    Russian scientists have always taken a large interest in fast vibrations. The works
+    <a href="references.html#blekhman_1">[1]</a> and <a href="references.html#chelomei_3">[3]</a> have been
+    main inspirations for us, and the Method of Direct Partition of Motion, developed by Professor Blekhman,
+    has been used to solve many of our problems.
+  </p>
+  <p>
+    We hope to inspire you to continue our work with fast vibrations. We are convinced that a lot of fast
+    vibration phenomena are just waiting to be discovered and that only your imagination and creativity sets
+    the limit.
+  </p>
+
+  <div class="card-row">
+    <a class="card" href="dima/Index.html">Simulations</a>
+    <a class="card" href="Jon/Index.html">Theory</a>
+    <a class="card" href="references.html">References</a>
+  </div>
+
+  <hr>
+  <p style="font-size:0.8rem;color:var(--muted)">
+    If you have any comments about the web-page, please contact
+    <a href="mailto:DTCHERNIAK@bksv.com">Dmitri Tcherniak</a>.
+  </p>
+</div>
+<script src="shared.js"></script>
+</body>
+</html>

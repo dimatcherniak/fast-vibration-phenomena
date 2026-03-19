@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum: How Fast Excitation Affects Resonant Dynamics</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>Pendulum: How Fast Excitation Affects Resonant Dynamics</h2>
+  <div class="sec-nav">
+    <a class="prev" href="VibPotential.html" title="Vibrational Potential"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+  </div>
+  <hr>
+
+  <div class="applet-wrap" id="pend-slowfast"></div>
+
+  <p>
+    Here we have a chance to examine how fast excitation affects resonant behavior. You should return
+    to the <a href="Resonance.html">pages</a> where the resonant behavior was considered. Remember that
+    a <em>frequency response</em> is a convenient characteristic which shows how the resonant magnitude
+    depends on excitation frequency &mdash; <strong>slow</strong> frequency! We have to remember that
+    now our pendulum is excited by <strong>both</strong> fast and slow forces. Due to this, we need two
+    groups of controls &mdash; the first defines slow excitation and the second defines fast.
+  </p>
+  <p>
+    Let&rsquo;s try to experiment. First choose the resonant condition, external or parametric. The
+    correspondent frequency response will be plotted, and the <strong style="color:red">red point</strong>
+    will appear to reflect the magnitude of oscillations. For now we just repeat classical experiments
+    on nonlinear dynamics. However, let us proceed: use the second group of controls to add some fast
+    excitation. The new, <strong style="color:#00ccff">blue/cyan</strong> peak appears. It reflects the
+    <strong>new</strong> system&rsquo;s response, whereas the <strong style="color:#00cc44">green</strong>
+    peak (left for comparison) is the old response without fast excitation.
+  </p>
+  <p>
+    We can see at least two effects: first &mdash; the peak crawls aside. We know that fast excitation
+    changes the natural frequency, and this shift corresponds to that change. Further, the peak curvature
+    also changes. It is especially noticeable when you increase <strong>Ax</strong> (Ay&nbsp;=&nbsp;0).
+    For certain values of Ax the peak becomes straight, and further increase of Ax causes the peak to
+    bend to another side. This means that a <em>softening nonlinearity transforms to a hardening one</em>.
+  </p>
+  <p>
+    More detailed treatment can be found in my report at
+    <a href="../references.html#tcherniak_22">[22]</a>.
+  </p>
+  <p>
+    Hopefully, you have some ideas about what we can expect from fast excitation now.
+  </p>
+
+  <div class="applet-clear"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="VibPotential.html" title="Vibrational Potential"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+  </div>
+</div>
+<script src="../pendulum-applet.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFullPendulum('pend-slowfast', 'Slow+Fast');
+  });
+</script>
+</body>
+</html>

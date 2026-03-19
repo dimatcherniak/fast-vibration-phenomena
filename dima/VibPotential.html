@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum: Vibrational Potential</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>How Fast Excitation Affects Equilibria and Natural Frequency</h2>
+  <div class="sec-nav">
+    <a class="prev" href="Fast.html" title="Fast Excitation"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="FastAndSlow.html" title="Next Section"></a>
+  </div>
+  <hr>
+
+  <div class="applet-wrap" id="pend-fast"></div>
+
+  <p>
+    This simulation allows us to examine the behavior of a pendulum subjected to fast excitation.
+    Three controls define the fast excitation parameters:
+  </p>
+  <ol>
+    <li><strong>Fr</strong> denotes how much the excitation frequency exceeds the natural frequency of
+    the pendulum. The value of <strong>Fr</strong> should be large: the non-trivial effects appear at
+    frequencies &gt;30 times greater than the system natural frequency. Classical cases when the
+    pendulum is subjected to slow (or resonant) excitation are considered
+    <a href="Resonance.html">here</a>.</li>
+    <li><strong>Ax</strong> is the magnitude of horizontal excitation as a fraction of the pendulum length.</li>
+    <li><strong>Ay</strong> is the same for vertical vibration.</li>
+  </ol>
+  <p>
+    The thin yellow line will appear near the pendulum to denote the direction and intensity of the
+    applied fast vibration.
+  </p>
+  <p>
+    The curves below the pendulum show the system&rsquo;s <strong>potential energy</strong>
+    (<strong style="color:#00ff44">green</strong> line). Minima correspond to stable equilibria and
+    maxima to unstable. Fast excitation changes the potential field: the
+    <strong style="color:#ff4444">red</strong> line denotes the so-called vibrational potential. It
+    appears if you increase <strong>Ax</strong> or <strong>Ay</strong>. Adding the vibrational
+    potential to the usual (static) potential, we obtain a new <strong>total</strong> potential of the
+    system (<strong style="color:#00ccff">blue/cyan</strong> line). The shape of the new potential
+    defines the slow dynamics: you can create new equilibria and remove old ones. The curvature near a
+    stable equilibrium determines the natural frequency of oscillations about that equilibrium.
+  </p>
+  <p>Some interesting well-known phenomena:</p>
+  <ol>
+    <li><strong>The Kapitza pendulum</strong> which is stable in the upward position. Make
+    <strong>Ay</strong> &gt; 0.055 and carefully put the pendulum into the upward position and then
+    release it. It should be stable there.</li>
+    <li>If you increase <strong>Ax</strong> from zero (Ay&nbsp;=&nbsp;0), you will see the downward
+    position becoming unstable but two new stable equilibria appear. In short, the pendulum is attracted
+    to the line of fast vibration (thin yellow line).</li>
+  </ol>
+  <p>
+    <strong>Try to make your own experiments.</strong> You can find some <strong>theory</strong>
+    explaining these effects <a href="../Jon/Theory1.html">here.</a>
+  </p>
+  <hr>
+  <p>In the <a href="FastAndSlow.html">next page</a> we&rsquo;ll see what happens if one mixes the slow and the fast excitation.</p>
+
+  <div class="applet-clear"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="Fast.html" title="Fast Excitation"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="FastAndSlow.html" title="Next Section"></a>
+  </div>
+</div>
+<script src="../pendulum-applet.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFullPendulum('pend-fast', 'Fast');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nonlinear Vibration: Pendulum</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>Nonlinear Vibration: Pendulum</h2>
+  <h4>by Dmitri Tcherniak &mdash; Department of Solid Mechanics, Technical University of Denmark</h4>
+  <div class="sec-nav">
+    <a class="prev" href="Index.html" title="Index"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Resonance.html" title="Next Section"></a>
+  </div>
+  <hr>
+
+  <div class="applet-wrap" id="pend-only"></div>
+
+  <p>
+    Here we consider the nonlinear dynamics of a pendulum, the most simple 1-degree-of-freedom
+    mechanical system one can imagine. Its dynamics is governed by a very simple ordinary differential
+    equation of motion which is usually written in the following non-dimensional form:
+  </p>
+  <p class="eq-center"><img class="eq" src="EQ_MOT.GIF" height="21" width="161" alt="Equation of motion"></p>
+  <p>
+    where <img class="eq" src="TETA.GIF" height="16" width="10" alt="theta"> is the angle of inclination.
+    The first term represents inertia, the second &mdash; damping, the third &mdash; the restoring force, here
+    the gravity. The right-hand side is loading; for free pendulum oscillations it equals zero.
+  </p>
+  <p>
+    You can make your own numerical experiment by means of the
+    <a href="Proggy.html">pendulum model</a> you see on your right: using the cursor try to catch the
+    pendulum bob, drag it aside and drop. The pendulum starts to swing. The oscillations will decay due
+    to damping. You can change the damping parameter, switch damping off, or make it negative.
+    <strong>Try it!</strong>
+  </p>
+  <p>Subjected to different kinds of loading, the pendulum demonstrates a wide variety of dynamic behavior. In the next pages we will consider:</p>
+  <p>
+    <strong>A.</strong> Resonant behavior:<br>
+    &nbsp;&nbsp;A1. <a href="Resonance.html">External resonant case</a> (pendulum subjected to <strong>horizontal</strong> excitation)<br>
+    &nbsp;&nbsp;A2. <a href="ParamResonance.html">Parametric resonant case</a> (pendulum subjected to <strong>vertical</strong> excitation)<br>
+    <strong>B.</strong> Pendulum behavior under very <a href="Fast.html">fast excitation</a><br>
+    <strong>C.</strong> How fast excitation changes the <a href="FastAndSlow.html">nonlinear properties</a> of a pendulum
+  </p>
+
+  <div class="applet-clear"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="Index.html" title="Index"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="Resonance.html" title="Next Section"></a>
+  </div>
+</div>
+<script src="../pendulum-applet.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFullPendulum('pend-only', 'Only');
+  });
+</script>
+</body>
+</html>

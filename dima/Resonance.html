@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum: Primary External Resonance</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>Pendulum: Primary External Resonance</h2>
+  <div class="sec-nav">
+    <a class="prev" href="Pendulum.html" title="About a pendulum"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="ParamResonance.html" title="Next Section"></a>
+  </div>
+  <hr>
+
+  <div class="applet-wrap" id="pend-slow"></div>
+
+  <p>
+    Here you will try to provoke two different resonances. The first one is called <em>external</em>:
+    imagine the pendulum&rsquo;s suspension point is subjected to horizontal motion. The equation of
+    motion becomes:
+  </p>
+  <p class="eq-center"><img class="eq" src="EXT_RES.GIF" height="21" width="160" alt="External resonance equation"></p>
+  <p>
+    Here <em>q</em> is excitation magnitude and <img class="eq" src="NJU.GIF" height="13" width="10" alt="nu">
+    is excitation frequency. Of course, the pendulum starts to swing. When the frequency of excitation
+    is close to the natural pendulum frequency
+    <img class="eq" src="OMEGA0.GIF" height="20" width="20" alt="omega_0"> (here &omega;<sub>0</sub>&nbsp;=&nbsp;1),
+    external resonance appears and the oscillation magnitude increases wildly.
+  </p>
+  <p>
+    It is very important to predict resonance and give its quantitative properties, i.e. obtain an
+    analytical solution. But the equation does not allow a closed-form solution. In order to get an
+    approximate solution, let us consider <em>finite but small oscillations</em> only. Expanding
+    <em>sin</em> into a Taylor series:
+  </p>
+  <p class="eq-center"><img class="eq" src="EXT_RES1.GIF" height="21" width="176" alt="Expanded equation"></p>
+  <p>
+    Applying the method of multiple scales, one obtains the following approximation:
+  </p>
+  <p class="eq-center"><img class="eq" src="SOL_RES.GIF" height="21" width="320" alt="Solution"></p>
+  <p>
+    where <img class="eq" src="EPSILON.GIF" height="12" width="10" alt="epsilon"> is a small parameter,
+    <em>a</em> is the magnitude and <img class="eq" src="PSI.GIF" height="14" width="14" alt="psi"> is the
+    phase of oscillations. The frequency response expression used to plot the curve:
+  </p>
+  <p class="eq-center"><img class="eq" src="A_EXT.GIF" height="54" width="252" alt="Frequency response"></p>
+
+  <p>
+    That&rsquo;s enough theory. You can find the detailed explanation in
+    <a href="http://www.staff.dtu.dk/jjth">Jon Thomsen&rsquo;s</a> text-book
+    <em><a href="http://www.springer.com/materials/mechanics/book/978-3-540-40140-7">Vibrations and Stability</a></em>.
+    Now let us make the experiment: choose <strong>&lsquo;External Resonance&rsquo;</strong> in the
+    selection box. The frequency response (magnitude <em>vs.</em> excitation frequency) will be plotted.
+    You can change excitation parameters: magnitude <em>q</em>&nbsp;=&nbsp;Qx, frequency
+    <img class="eq" src="NJU.GIF" height="13" width="10" alt="nu"> and damping.
+  </p>
+  <p>
+    First try to change damping and loading magnitude to observe how the curve reacts. Then compare the
+    quality of analytical approximation and the &lsquo;exact&rsquo; response given by numerical simulation.
+    The numerical solution gives the pendulum response (you can see the simulation) and allows one to
+    determine the magnitude &mdash; the <strong style="color:red">red point</strong>. Press
+    <strong>Mark</strong> to leave a footprint at the current frequency.
+  </p>
+  <p>
+    In the <a href="ParamResonance.html">next page</a> we shall try to provoke the parametric resonance.
+  </p>
+
+  <div class="applet-clear"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="Pendulum.html" title="About a pendulum"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="ParamResonance.html" title="Next Section"></a>
+  </div>
+</div>
+<script src="../pendulum-applet.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    initFullPendulum('pend-slow', 'Slow');
+  });
+</script>
+</body>
+</html>

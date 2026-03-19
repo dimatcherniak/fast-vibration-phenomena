@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendulum: The Effects of Fast Excitation</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">Fast Vibration Phenomena</span>
+  <a href="../index.html">Home</a>
+  <a href="Index.html">Simulations</a>
+  <a href="../Jon/Index.html">Theory</a>
+  <a href="../references.html">References</a>
+  <a href="../Photos.html">Authors</a>
+</nav>
+<div class="page-wrap">
+  <h2>Pendulum: The Effects of Fast Excitation</h2>
+  <h4>by Dmitri Tcherniak &mdash; Department of Solid Mechanics, Technical University of Denmark</h4>
+  <div class="sec-nav">
+    <a class="prev" href="ParamResonance.html" title="Parametric Resonance"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="VibPotential.html" title="Next Section"></a>
+  </div>
+  <hr>
+
+  <p>
+    Now we are about to consider the effects of high-frequency excitation. The frequency of such an
+    excitation many times exceeds the natural frequency of a system. Thus we will distinguish the
+    &lsquo;<em>slow</em>&rsquo; dynamics (at frequencies close to the natural frequency: e.g., usual
+    resonant response) and &lsquo;<em>fast</em>&rsquo; dynamics at the frequency of fast excitation.
+  </p>
+  <p>
+    High frequency excitation affects the &lsquo;slow&rsquo; linear behavior of a dynamical system.
+    An appearance of a &lsquo;vibrational force&rsquo; also changes the dynamics of a system.
+  </p>
+  <p>
+    Let us demonstrate the three most well-known phenomena caused by fast excitation. We will use a
+    pendulum whose axis can oscillate at high frequency in both the vertical and horizontal direction.
+  </p>
+  <hr>
+
+  <!-- Kapitza pendulum -->
+  <div class="pend-row">
+    <canvas data-pendulum='{"type":"Fast","Teta0":"2.8","Damp":"0.01","Omega":"30","ay":"0.065"}' width="100" height="100" class="sim-box"></canvas>
+    <div class="pend-text">
+      <p>
+        The first example, the so-called <em>Kapitza pendulum</em>, shows us that the upward, normally
+        unstable, equilibrium gains stability if the pendulum is subjected to <em>vertical</em>
+        high-frequency excitation (as shown by the yellow line). The oscillations decay due to damping
+        and we will find the pendulum pointing upward. You can slightly deflect it by dragging the bob
+        with the mouse, to see that it will be attracted to the upward position again. The downward
+        position is still stable, so if the deflection is large enough, the pendulum will be attracted
+        to the downward equilibrium.
+      </p>
+    </div>
+  </div>
+  <hr>
+
+  <!-- Horizontal excitation -->
+  <div class="pend-row">
+    <canvas data-pendulum='{"type":"Fast","Teta0":"0","Damp":"0.03","Omega":"30","ax":"0.05"}' width="100" height="100" class="sim-box"></canvas>
+    <div class="pend-text">
+      <p>
+        Here, by contrast to the previous case, we can see that fast <em>horizontal</em> excitation
+        causes the loss of stability of the downward position. The stable focus becomes an unstable
+        saddle-point &mdash; an attractor transforms to a repeller. Again, you can try to put the
+        pendulum into its previously stable position to see it has become unstable. Two new stable
+        equilibria have appeared somewhere aside. To be exact, they are not equilibria in the common
+        sense: the pendulum oscillates very fast about such &lsquo;equilibria&rsquo;. That&rsquo;s why
+        we call them <em>quasi-equilibria</em>. So now the pendulum has 4 quasi-equilibria: unstable
+        up- and downward positions and stable right and left positions.
+      </p>
+    </div>
+  </div>
+  <hr>
+
+  <!-- Frequency change: two pendulums side by side -->
+  <div class="pend-row">
+    <div style="display:flex;flex-direction:column;gap:6px;align-items:center;flex-shrink:0;">
+      <canvas data-pendulum='{"type":"Fast","Teta0":"0.2","Damp":"0.0","Omega":"30"}' width="100" height="100" class="sim-box"></canvas>
+      <canvas data-pendulum='{"type":"Fast","Teta0":"0.2","Damp":"0.0","Omega":"30","ay":"0.05"}' width="100" height="100" class="sim-box"></canvas>
+    </div>
+    <div class="pend-text">
+      <p>
+        The third effect of fast excitation is the change in natural frequency. Let us compare the two
+        pendulums on the left: the top one performs <em>free</em> undamped oscillations, whereas the
+        bottom one is subjected to fast vertical excitation.
+        <img src="../clock.gif" align="right" height="70" width="50" style="margin-left:1rem;" alt="Clock">
+        It is apparent that the oscillation frequency of the second pendulum is higher. It is also
+        possible to show that fast horizontal excitation will, in contrast, make the oscillation
+        frequency lower while the downward position is stable. This explains that a pendulum clock
+        mounted on a vibrated wall will probably be incorrect.
+      </p>
+    </div>
+  </div>
+  <hr>
+
+  <p>
+    We will try to examine these phenomena on the <a href="VibPotential.html">next page</a>. The
+    analytical treatment of the abovementioned phenomena can be found
+    <a href="../Jon/Theory1.html">here.</a>
+  </p>
+
+  <img src="peak.gif" align="left" height="125" width="320" style="margin:0 1.5rem 1rem 0;border:1px solid var(--border);" alt="Resonance peak shift animation">
+  <p>
+    Fast excitation also affects the nonlinear properties of systems and hence changes their resonant
+    behavior. The resonant peak examined on the previous pages shifts and changes its shape. In the
+    animation you can see how fast vertical vibration modifies the pendulum response for primary
+    external resonance. The green peak is plotted for the pendulum without fast excitation whereas the
+    red ones are for the rapidly excited pendulum (with different intensity). The peak shifts toward
+    the right because the natural frequency increases; the peak height decreases (the whole system
+    becomes more stiff) and the peak bends more toward the left. The last is a nonlinear phenomenon:
+    the nonlinearity becomes more soft due to fast vertical excitation.
+  </p>
+  <p>We&rsquo;ll try to study the nonlinear effects on some <a href="FastAndSlow.html">following pages</a>.</p>
+
+  <div style="clear:both;"></div>
+  <hr>
+  <div class="sec-nav">
+    <a class="prev" href="ParamResonance.html" title="Parametric Resonance"></a>
+    <a class="toc" href="Index.html" title="Contents"></a>
+    <a class="next" href="VibPotential.html" title="Next Section"></a>
+  </div>
+</div>
+<script src="../shared.js"></script>
+</body>
+</html>
